@@ -1,3 +1,12 @@
+Wersja 3.8.0
+• Całkowita przebudowa interfejsu aplikacji
+• Nowa Strona Główna z szybkim startem i Dziennymi Miksami
+• Ulepszona wyszukiwarka z podpowiedziami na żywo i gatunkami
+• Odświeżona lista utworów z czasem trwania i kopiowaniem playlist
+• Filtrowanie biblioteki w pasku bocznym oraz strzałki wstecz i dalej
+• Regulacja prędkości odtwarzania i synchronizacja tekstu
+• Szybkie polubienie utworu w odtwarzaczu i poprawki wydajności
+
 Wersja 3.7.0
 • Naprawiono wyświetlanie tekstu piosenki
 • Naprawiono migotanie okna aplikacji
