@@ -1,3 +1,8 @@
+Wersja 3.8.3
+• Nowa sekcja Aktualizacje aplikacji w Ustawieniach z numerem wersji i przyciskiem „Sprawdź teraz”
+• Opcja automatycznych aktualizacji (Auto-Update) instalująca nową wersję po uruchomieniu w trybie bezczynności
+• Klikalny badge wersji w pasku tytułowym oraz automatyczna synchronizacja numeru wersji w całej aplikacji
+
 Wersja 3.8.2
 • Pełna podstrona profilu słuchacza ze statystykami na żywo, top artystami, top utworami i siatką playlist
 • Przebudowany profil artysty z sekcją Popularne, filtrami dyskografii, podobnymi twórcami i pełną podstroną albumów
