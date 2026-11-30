@@ -1,3 +1,8 @@
+Wersja 3.9.1
+• Dodatkowe źródło zsynchronizowanych tekstów
+• Widoczny proces aktualizacji
+• Zapamiętywanie ostatnio słuchanego utworu, dokładnej sekundy i całej kolejki po zamknięciu aplikacji
+
 Wersja 3.9.0
 • Całkowicie nowy frontend na React + TypeScript + Vite
 • Odświeżony czysty interfejs
