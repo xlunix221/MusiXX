@@ -1,3 +1,12 @@
+Wersja 3.9.5
+• Płynny Fade-In i Fade-Out przy Play/Pauzie z konfiguracją czasu w Ustawieniach
+• Auto-pauza po odłączeniu słuchawek
+• Poprawiona normalizacja głośności
+• Dokładniejsze powiadomienia o premierach
+• Inteligentny Autoplay uczący się gustu muzycznego
+• Naprawiony ekran logowania Discord
+• MusiXX Wrapped 2026 i Archiwum Roczników
+
 Wersja 3.9.4
 • Akceptacja nowych telefonów w pilocie (biała lista, zmiana nazw i rozłączanie z PC)
 • Powiadomienie o połączeniu pilota z nazwą urządzenia, także przy zminimalizowanym oknie
