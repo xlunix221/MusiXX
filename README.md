@@ -2,7 +2,7 @@
 
 MusiXX to nowoczesny, Darmowy, lekki i napisany w Pythonie odtwarzacz muzyczny z eleganckim interfejsem graficznym. Aplikacja pozwala na bezproblemowe wyszukiwanie i odtwarzanie muzyki, zarządzanie własnymi playlistami oraz posiada inteligentny system Autoplay.
 
-<img width="3839" height="2108" alt="image" src="https://github.com/user-attachments/assets/17e58d68-ed7e-4de4-82fb-8c5e5547b008" />
+<img width="3831" height="2075" alt="image" src="https://github.com/user-attachments/assets/a6176add-e118-4e7e-b035-07ca4910e97a" />
 
 
 ## ✨ Główne funkcje
