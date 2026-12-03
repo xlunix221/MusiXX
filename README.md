@@ -22,9 +22,9 @@ MusiXX to nowoczesny, Darmowy, lekki i napisany w Pythonie odtwarzacz muzyczny z
 ## 🛠️ Wymagania
 Windows 10/11
 
-Pobranie z Releases: [Kliknij tutaj aby pobrać](https://github.com/xlunix221/MusiXX/releases/download/latest/MusiXX.exe)
+Pobranie z Releases: [Kliknij tutaj aby pobrać](https://github.com/xlunix221/MusiXX/releases/download/latest/MusiXX-Setup.exe)
 
-Pobranie z HuggingFace: [Kliknij tutaj aby pobrać](https://huggingface.co/datasets/XluniX/MusiXX/resolve/main/MusiXX.exe)
+Pobranie z HuggingFace: [Kliknij tutaj aby pobrać](https://huggingface.co/datasets/XluniX/MusiXX/resolve/main/MusiXX-Setup.exe)
 
 *(Jeśli masz restrykcyjnego antywirusa, może on blokować uruchomienie odtwarzacza, ponieważ aplikacja używa skryptów .bat i pobiera aktualizacje prosto z GitHuba. Wystarczy dodać program do wyjątków).*
 
